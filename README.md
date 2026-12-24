@@ -1,8 +1,6 @@
-### Hey there
+### Hey 
 
-I’m Lorenzo Mazzoccante and I'm a Software Developer. I love coding in Go, Python and TypeScript.
-
-I like reading books! Check my [tracker](https://github.com/mazzoccantelorenzo/Books).
+Check my [tracker](https://github.com/mazzoccantelorenzo/Books).
 
 <br/>
 

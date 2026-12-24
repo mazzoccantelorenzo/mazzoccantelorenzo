@@ -1,6 +1,6 @@
 ### Hey 
 
-Check my [tracker](https://github.com/mazzoccantelorenzo/Books).
+Check my [book tracker](https://github.com/mazzoccantelorenzo/Books).
 
 <br/>
 

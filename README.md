@@ -1,4 +1,4 @@
-### Hey 
+### Hey!
 
 Check my [book tracker](https://github.com/mazzoccantelorenzo/Books).
 
